@@ -1,0 +1,77 @@
+[33mcommit 8d3c035c77d2cd13829991f3c0aae08dca63d3c8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 15:19:03 2026 +0700
+
+    clean up notes.js
+
+[33mcommit 9b4ed0130b4b13fd3d5329ac60f4f0970be2346c[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 15:15:40 2026 +0700
+
+    fix notes.js to ES modules
+
+[33mcommit 5639d81e89f3f1160fbaeac18f868091b86b9f0f[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 15:12:45 2026 +0700
+
+    convert handler to ES modules
+
+[33mcommit c024d64e389a3876b48af992147d509ff04e1a81[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 15:11:41 2026 +0700
+
+    convert handler to ES modules
+
+[33mcommit 699bf5269ca11009d84f7eb1cfa0fa27d2f3d4f8[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 15:10:07 2026 +0700
+
+    convert handler to ES modules
+
+[33mcommit 0d80379fece103043d87d939bfe38a194f902493[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 15:05:14 2026 +0700
+
+    convert to ES modules
+
+[33mcommit 391b5c1ebe8ba940419110f459a1b54abe2e4c4e[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 14:58:16 2026 +0700
+
+    use named export for routes
+
+[33mcommit 5cb34ef2536e2cbd8fd15e4bca4de89fb780e5c8[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 14:56:20 2026 +0700
+
+    use named export for routes
+
+[33mcommit 058d662206f6c1457549f842a9f7ef5d3b5437c1[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 14:19:40 2026 +0700
+
+    fix bugs host value
+
+[33mcommit e67167b15b0908cfdfb0bc5d71d66811d149f5d6[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 14:05:46 2026 +0700
+
+    convert to ES modules
+
+[33mcommit 4160a01960f9b596183949e044aae7a45f0d4f67[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 13:59:42 2026 +0700
+
+    convert to ES modules
+
+[33mcommit f44c4851511e2bfb4eaa2b86ae9a36810ae19d22[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Fri Jan 23 13:21:20 2026 +0700
+
+    fix bugs host value
+
+[33mcommit c4ae80fb12d03815f02648cea8ddac44c22961e5[m
+Author: Ilhamdz <ilhamdzil451@gmail.com>
+Date:   Tue Jan 13 12:59:47 2026 +0700
+
+    initial commit

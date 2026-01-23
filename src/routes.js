@@ -1,10 +1,10 @@
-const {
+import {
   addNoteHandler,
   getAllNotesHandler,
   getNoteByIdHandler,
   editNoteByIdHandler,
   deleteNoteByIdHandler,
-} = require('./handler');
+} from './handler';
 
 const routes = [
   {
@@ -34,4 +34,4 @@ const routes = [
   },
 ];
 
-module.exports = routes;
+export default routes;
