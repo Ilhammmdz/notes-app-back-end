@@ -1,17 +1,21 @@
-import express from 'express';
-import { routes } from './routes.js';
-import cors from 'cors';
+const Hapi = require('@hapi/hapi');
+const routes = require('./routes');
 
-const app = express();
-const port = process.env.PORT || 3000;
-const host = process.env.NODE_ENV !== 'production' ? 'localhost' : '0.0.0.0';
+const init = async () => {
+  const server = Hapi.server({
+    port: process.env.PORT || 3000,
+    host: process.env.NODE_ENV === 'production' ? '0.0.0.0' : 'localhost',
+    routes: {
+      cors: {
+        origin: ['*'],
+      },
+    },
+  });
 
-app.use(express.json());
-app.use(cors({
-  origin: '*'
-}));
-app.use('/', routes);
+  server.route(routes);
 
-app.listen(port, () => {
-  console.log(`Server running at http://${host}:${port}`);
-});
+  await server.start();
+  console.log(`Server running at: ${server.info.uri}`);
+};
+
+init();

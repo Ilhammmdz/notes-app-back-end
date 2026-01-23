@@ -1,5 +1,5 @@
-import { nanoid } from 'nanoid';
-import notes from './notes.js';
+const { nanoid } = require('nanoid');
+const notes = require('./notes');
 
 // Handler untuk menambahkan catatan baru
 const addNoteHandler = (request, h) => {
@@ -115,7 +115,7 @@ const deleteNoteByIdHandler = (request, h) => {
   return response;
 };
 
-export {
+module.exports = {
   addNoteHandler,
   getAllNotesHandler,
   getNoteByIdHandler,

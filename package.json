@@ -1,7 +1,6 @@
 {
   "name": "notes-app-back-end",
   "version": "1.0.0",
-  "type": "module",
   "main": "index.js",
   "scripts": {
   "start:prod": "NODE_ENV=production node ./src/server.js",
