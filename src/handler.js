@@ -1,5 +1,5 @@
 const { nanoid } = require('nanoid');
-const notes = require('./notes.js');
+const notes = require('./notes');
 
 // Handler untuk menambahkan catatan baru
 const addNoteHandler = (request, h) => {
@@ -115,7 +115,7 @@ const deleteNoteByIdHandler = (request, h) => {
   return response;
 };
 
-exports = {
+module.exports = {
   addNoteHandler,
   getAllNotesHandler,
   getNoteByIdHandler,
